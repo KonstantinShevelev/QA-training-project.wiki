@@ -3,4 +3,4 @@ A Mind map made with XMind
 Direct link 
 https://app.xmind.com/share/ThHVDc6v
 
-<img width="723" height="887" alt="image" src="https://github.com/user-attachments/assets/73bd9fed-3e6b-4283-90fa-febd846e670a" />
+<img width="1366" height="908" alt="image" src="https://github.com/user-attachments/assets/3e02db9d-6006-4e68-b1f5-963d24829a80" />
