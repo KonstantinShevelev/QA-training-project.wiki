@@ -20,8 +20,7 @@ Security is critical in banking systems, even when working with a demo environme
 ### 3. 🏆 [Top-3 Risks in the Test Plan](Top-3_Risks)
 ### 4. 📋 [Test Cases](Test-Cases)
 ### 5. 🤖 [Cases suitable for automation](Automation)
-- 🤖 [Automation](Automation)
-- 🐞 Bugs
+### 6. 🐞 [Defect Examples](Bugs)
 _________________________________________________________________________________________________________________________________________________________
 **Object for the test** 
 
