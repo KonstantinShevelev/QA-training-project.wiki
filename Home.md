@@ -18,7 +18,7 @@ For a banking interface, it’s important that the application works correctly a
 Security is critical in banking systems, even when working with a demo environment. Within the scope of manual testing, I will verify that internal pages are not accessible without authentication, that logout works properly, that no private data is shown to unauthenticated users, how the system handles direct URL navigation attempts, and whether automatic session timeout logout is implemented and functioning correctly.
 
 ### 3. 📋 [Top-3 Risks in the Test Plan](Top-3_Risks)
-- 🐞 [Bug Reports](Bug-Reports)
+- 🐞 [Test Cases](Test-Cases)
 - 🧠 [Mind Maps](Jopka)
 - 🤖 [Automation](Automation)
 _________________________________________________________________________________________________________________________________________________________
