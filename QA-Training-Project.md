@@ -6,5 +6,5 @@ This is my QA portfolio project. Contains test plans, test cases, bug reports, a
 - 📄 [Test Cases](Test-Cases)
 - 📋 [Checklist](Checklist)
 - 🐞 [Bug Reports](Bug-Reports)
-- 🧠 [Mind Maps](Mind-Maps)
+- 🧠 [Mind Maps](Jopka)
 - 🤖 [Automation](Automation)
