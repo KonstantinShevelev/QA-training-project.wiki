@@ -1,6 +1,6 @@
-Welcome to the QA-training-project wiki!
+# Welcome to the QA-training-project wiki!
 
-**My task was the following:**
+**Object for the test** 
 
 SUT: https://idemo.bspb.ru/
 
@@ -44,5 +44,13 @@ Final Exam Assignment:
 
 8. **Describe the defects** found in QASE and add links to the test paper document (at least three defects). You must include at least three real defects found during testing. Each defect must be documented properly and must represent an actual issue in the system. Artificial or imaginary defects will not be accepted.
 
+_________________________________________________________________________________________________________________________________________________________
+### 1. Decomposition of the task 
 
+A Mind map made with XMind
+
+Direct link 
+https://app.xmind.com/share/ThHVDc6v
+
+<img width="1366" height="908" alt="image" src="https://github.com/user-attachments/assets/3e02db9d-6006-4e68-b1f5-963d24829a80" />
 
